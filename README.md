@@ -60,8 +60,8 @@
 </p>
 ## 🎬 MOEIN.exe — Official Introduction
 
-Our first AI-generated introduction video.
+اولین ویدیوی معرفی پروژه MOEIN.exe
 
-[▶ Watch MOEIN-INTRO-01](videos/MOEIN-INTRO-01.mp4)
+[▶ تماشای ویدیوی معرفی در YouTube](https://youtube.com/shorts/mao9dYVjN5M)
 
 Learn • Build • Create • Grow
