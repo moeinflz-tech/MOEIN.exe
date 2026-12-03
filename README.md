@@ -58,3 +58,10 @@
 <p align="center">
   <i>Still learning. Still building. Still moving forward.</i>
 </p>
+## 🎬 MOEIN.exe — Official Introduction
+
+Our first AI-generated introduction video.
+
+[▶ Watch MOEIN-INTRO-01](videos/MOEIN-INTRO-01.mp4)
+
+Learn • Build • Create • Grow
